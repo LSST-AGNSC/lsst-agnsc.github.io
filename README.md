@@ -14,6 +14,7 @@ Markdown file: edit it on GitHub, commit, and the site rebuilds in about a minut
 | Previous Talks (linked from Meetings) | `meetings/talks.md` (list in the front matter, see below) |
 | Projects (Project Proposal form) | `projects.md` |
 | Documents | `documents.md` (list in the front matter, see below) |
+| Publications | `_includes/publications.html` (see below) |
 | Members | `members.md` |
 | Apply (Membership Application form) | `apply.md` |
 | Contact | `contact.md` |
@@ -32,6 +33,13 @@ file name on the site then links to its folder. Direct per-file links are filled
 `_data/files.yml` automatically by the "Update Drive links" GitHub Action (Actions tab > Update
 Drive links > Run workflow; it also runs weekly and whenever `drive.yml` changes). Locally the
 same can be done with `python3 tools/drive_links.py`.
+
+## Updating the publication list
+
+Replace `_includes/publications.html` with the new HTML file from the list maintainer, keeping that
+file name, and commit. Nothing else needs editing. A full HTML document is fine: the Publications
+page keeps only what is inside its `<body>`, minus its first `<h1>` title, so the site's own look applies. The file must not
+contain `{{` or `{%` (Jekyll would read them as template code).
 
 ## Adding a document or talk
 

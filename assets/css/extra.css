@@ -38,3 +38,6 @@
 /* links near the top edge of the header */
 .global-profile { top: 14px; right: 1.5%; }
 .global-profile ul li:last-child a { padding-right: 0; }
+
+/* Publications page: space between papers (the list file's own styles are dropped) */
+.publications li { margin-bottom: 0.9em; }

@@ -1,0 +1,23 @@
+---
+title: Publications
+---
+{%- comment -%}
+The list itself is _includes/publications.html, the file as received from the collaborator: replace it
+to update the page, nothing else to edit. A full HTML document is cut down to what is inside <body>,
+so its own <head> and styles are dropped and the page takes the site's look. Its first <h1> is dropped
+too, since the layout already shows the page title. A bare fragment is used as is.
+{%- endcomment -%}
+{%- capture raw -%}{% include publications.html %}{%- endcapture -%}
+{%- if raw contains "<body" -%}
+  {%- assign raw = raw | split: "<body" | last -%}
+  {%- assign body_attrs = raw | split: ">" | first -%}
+  {%- assign raw = raw | remove_first: body_attrs | remove_first: ">" | split: "</body>" | first -%}
+{%- endif -%}
+{%- if raw contains "<h1" -%}
+  {%- assign h1_parts = raw | split: "<h1" -%}
+  {%- assign h1_inner = h1_parts[1] | split: "</h1>" | first -%}
+  {%- assign raw = raw | remove_first: "<h1" | remove_first: h1_inner | remove_first: "</h1>" -%}
+{%- endif -%}
+<div class="publications">
+{{ raw }}
+</div>
