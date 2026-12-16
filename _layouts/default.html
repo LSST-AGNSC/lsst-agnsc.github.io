@@ -53,7 +53,7 @@
       <section id="content" role="main">
         {% unless page.url == "/" %}<div id="breadcrumbs"><h2 class="element-invisible">You are here</h2><nav class="breadcrumb"><a href="{{ '/' | relative_url }}">Home</a> » {{ page.title }}</nav></div>{% endunless %}
         <div id="content-wrap">
-          <h1 class="page-title">{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }}{% endif %}</h1>
+          <h1 class="page-title">{% if page.url == "/" %}Rubin/LSST {{ site.title }}{% else %}{{ page.title }}{% endif %}</h1>
           <div class="region region-content">
             <div id="block-system-main" class="block block-system">
               <div class="content">

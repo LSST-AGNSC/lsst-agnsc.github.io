@@ -1,9 +1,6 @@
 ---
 title: Home
 ---
-## Welcome to the LSST AGN Science Collaboration!
-
-
 ## On this site
 
 - [Meetings](/meetings/) – Collaboration meetings since 2017, and talks by or to members at other meetings.
