@@ -1,11 +1,12 @@
 ---
-title: Members
+title: LSST AGN SC Membership List
 ---
 <!-- One member per line. A blank line separates the groups. -->
 
-## **LSST AGN SC MEMBERSHIP LIST**
+[Associate members](#associate) \| [Full members](#full) \| [Core members](#core)
 
-**Associate Members:**
+## **Associate Members:**
+{: #associate .tier}
 
 Greique Ademir Valk (UFSM)
 David Alexander (Durham Univ)
@@ -318,7 +319,8 @@ Mudit Garg (New York Univ)
 Paul Gontard (Stanford Univ)
 Gianni Sims (Florida Atlantic Univ)
 
-**Full Members:**
+## **Full Members:**
+{: #full .tier}
 
 Franz Bauer (Pont Univ Catolica)
 Angela Bongiorno (INAF - Obs of Rome)
@@ -345,7 +347,8 @@ Ilsang Yoon (NRAO)
 Weixiang Yu (Penn State)
 Fan Zou (Univ Michigan)
 
-**Core Members:**
+## **Core Members:**
+{: #core .tier}
 
 Roberto Assef (Univ Diego Portales)
 W. Niel Brandt (Penn State)

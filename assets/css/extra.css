@@ -53,3 +53,7 @@
   #sidebar { width: 22%; }
   #content { width: 69%; margin-right: 28%; }
 }
+
+/* Members page: tier headings, sized between the page heading and the names, close to their list */
+.tier { font-size: 19px; margin: 1.4em 0 0; }
+.tier + p { margin-top: 0.4em; }
