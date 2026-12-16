@@ -14,11 +14,13 @@ Markdown file: edit it on GitHub, commit, and the site rebuilds in about a minut
 | Previous Talks (linked from Meetings) | `meetings/talks.md` (list in the front matter, see below) |
 | Projects (Project Proposal form) | `projects.md` |
 | Documents | `documents.md` (list in the front matter, see below) |
-| Publications | `_includes/publications.html` (see below) |
+| Publications (links to the list and the two forms) | `publications.md` |
+| Publication List | `_includes/publications.html` (see below) |
+| Publication request pages | `publication_review.md`, `publication_dispute.md` |
 | Members | `members.md` |
 | Apply (Membership Application form) | `apply.md` |
-| Contact | `contact.md` |
-| Contact request pages | `project_join_request.md`, `publication_review.md`, `publication_dispute.md`, `general_inquiry.md` |
+| Contact Us | `contact.md` |
+| Contact request page | `general_inquiry.md` |
 | Sidebar "Quick links" | `_includes/sidebar.md` |
 
 Each file starts with a short header between `---` lines (the title), followed by Markdown.
@@ -37,8 +39,8 @@ same can be done with `python3 tools/drive_links.py`.
 ## Updating the publication list
 
 Replace `_includes/publications.html` with the new HTML file from the list maintainer, keeping that
-file name, and commit. Nothing else needs editing. A full HTML document is fine: the Publications
-page keeps only what is inside its `<body>`, minus its first `<h1>` title, so the site's own look applies. The file must not
+file name, and commit. Nothing else needs editing. A full HTML document is fine: the Publication
+List page keeps only what is inside its `<body>`, minus its first `<h1>` title, so the site's own look applies. The file must not
 contain `{{` or `{%` (Jekyll would read them as template code).
 
 ## Adding a document or talk
@@ -74,13 +76,13 @@ address is the folder plus the file name. Meetings whose details are on an exter
 
 ## Menu and contact forms
 
-- Menu entries: `_data/navigation.yml`.
-- Online forms: six pages carry a form (`apply.md`, `projects.md`, `project_join_request.md`,
+- Menu entries: `_data/navigation.yml`. Home also describes each tab (`index.md`), so update both.
+- Online forms: five pages carry a form (`apply.md`, `projects.md`,
   `publication_review.md`, `publication_dispute.md`, `general_inquiry.md`), listed in
   `_data/forms.yml`. Paste a Google Form link into `url` there and the page embeds the form; until
   then it shows a notice. Each page ends with "What the form asks", the field list of the original
   web form, to mirror when building the Google Form. Entries with `contact: true` appear in the
-  Contact dropdown.
+  Contact Us dropdown. The Publications dropdown is listed in `_data/navigation.yml`.
 
 ## Previewing locally (optional)
 

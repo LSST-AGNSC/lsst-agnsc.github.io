@@ -1,5 +1,5 @@
 # Main menu, in order. 'url' is the page address; sub-items appear in a dropdown.
-# The Contact dropdown lists the request-type pages from _data/forms.yml.
+# The Contact Us dropdown lists the request-type pages from _data/forms.yml.
 - title: Home
   url: /
 - title: Meetings
@@ -10,10 +10,19 @@
   url: /documents/
 - title: Publications
   url: /publications/
+  children:
+    - title: Publication List
+      url: /publication_list/
+    - title: Publication Review
+      url: /publication_review/
+    - title: Publication Dispute
+      url: /publication_dispute/
 - title: Members
   url: /members/
 - title: Apply
   url: /apply/
-- title: Contact
+- title: Contact Us
   url: /contact/
   children: forms
+- title: Internal Wiki
+  url: https://lsstagn.miraheze.org/wiki/Main_Page

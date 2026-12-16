@@ -39,5 +39,10 @@
 .global-profile { top: 14px; right: 1.5%; }
 .global-profile ul li:last-child a { padding-right: 0; }
 
-/* Publications page: space between papers (the list file's own styles are dropped) */
+/* Publication List page: space between papers (the list file's own styles are dropped) */
 .publications li { margin-bottom: 0.9em; }
+
+/* Main menu: tighter tabs at tablet width so all nine fit on one row */
+@media screen and (min-width: 768px) and (max-width: 960px) {
+  #main-menu > ul.menu > li > a { padding-left: 8px; padding-right: 8px; font-size: 13px; }
+}
